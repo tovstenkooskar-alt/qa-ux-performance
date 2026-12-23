@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-23T06:50:25.119Z",
+  "chrome": "159.0.8154.112",
+  "url": "https://www.youtube.com/?hl=ru",
+  "viewport": [
+    1440,
+    960
+  ],
+  "window": "navigation start until five seconds after load",
+  "cache": "disabled for all measurements",
+  "runs": [
+    {
+      "run": 1,
+      "status": 200,
+      "network": {
+        "total": 140,
+        "done": 139,
+        "failed": 1,
+        "encodedBytes": 4322613,
+        "types": {
+          "Document": 2,
+          "Script": 20,
+          "Stylesheet": 8,
+          "Image": 5,
+          "Font": 3,
+          "XHR": 2,
+          "Fetch": 97,
+          "Media": 4
+        }
+      },
+      "cdp": {
+        "LayoutCount": 31,
+        "RecalcStyleCount": 71,
+        "ScriptDuration": 1.023151,
+        "TaskDuration": 1.497585
+      },
+      "url": "https://www.youtube.com/",
+      "title": "YouTube",
+      "ttfb": 149.09999990463257,
+      "domContentLoaded": 547.7999999523163,
+      "load": 1940,
+      "fcp": 388,
+      "lcp": 1496,
+      "cls": 0.1602885480967078,
+      "fid": 1,
+      "observed": [
+        "largest-contentful-paint",
+        "layout-shift",
+        "first-input"
+      ],
+      "firstEvent": "pointerdown"
+    },
+    {
+      "run": 2,
+      "status": 200,
+      "network": {
+        "total": 138,
+        "done": 135,
+        "failed": 1,
+        "encodedBytes": 4297259,
+        "types": {
+          "Document": 2,
+          "Script": 20,
+          "Stylesheet": 8,
+          "Image": 5,
+          "Font": 3,
+          "XHR": 2,
+          "Fetch": 99
+        }
+      },
+      "cdp": {
+        "LayoutCount": 32,
+        "RecalcStyleCount": 64,
+        "ScriptDuration": 1.05066,
+        "TaskDuration": 1.501616
+      },
+      "url": "https://www.youtube.com/",
+      "title": "YouTube",
+      "ttfb": 113.09999990463257,
+      "domContentLoaded": 409.2000000476837,
+      "load": 1830.3999998569489,
+      "fcp": 320,
+      "lcp": 1344,
+      "cls": 0.0053470363538451636,
+      "fid": 1.0999999046325684,
+      "observed": [
+        "largest-contentful-paint",
+        "layout-shift",
+        "first-input"
+      ],
+      "firstEvent": "pointerdown"
+    },
+    {
+      "run": 3,
+      "status": 200,
+      "network": {
+        "total": 142,
+        "done": 139,
+        "failed": 1,
+        "encodedBytes": 4322397,
+        "types": {
+          "Document": 2,
+          "Script": 20,
+          "Stylesheet": 8,
+          "Image": 5,
+          "Font": 3,
+          "XHR": 2,
+          "Fetch": 99,
+          "Media": 4
+        }
+      },
+      "cdp": {
+        "LayoutCount": 30,
+        "RecalcStyleCount": 61,
+        "ScriptDuration": 1.004792,
+        "TaskDuration": 1.440781
+      },
+      "url": "https://www.youtube.com/",
+      "title": "YouTube",
+      "ttfb": 108.5,
+      "domContentLoaded": 431.2000000476837,
+      "load": 1962,
+      "fcp": 312,
+      "lcp": 1348,
+      "cls": 0.0053470363538451636,
+      "fid": 1.6000001430511475,
+      "observed": [
+        "largest-contentful-paint",
+        "layout-shift",
+        "first-input"
+      ],
+      "firstEvent": "pointerdown"
+    }
+  ]
+}

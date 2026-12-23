@@ -1,0 +1,326 @@
+{
+  "source": "Lighthouse CLI, selected fields without request URLs or session data",
+  "fetchTime": "2026-12-23T06:47:52.217Z",
+  "version": "13.9.1",
+  "requestedUrl": "https://www.youtube.com/?hl=ru",
+  "finalUrl": "https://www.youtube.com/",
+  "device": {
+    "mobile": false,
+    "width": 1350,
+    "height": 940,
+    "deviceScaleFactor": 1,
+    "disabled": false
+  },
+  "throttlingMethod": "simulate",
+  "throttling": {
+    "rttMs": 40,
+    "throughputKbps": 10240,
+    "requestLatencyMs": 0,
+    "downloadThroughputKbps": 0,
+    "uploadThroughputKbps": 0,
+    "cpuSlowdownMultiplier": 1
+  },
+  "metrics": {
+    "firstContentfulPaint": 817,
+    "largestContentfulPaint": 3305,
+    "interactive": 4302,
+    "speedIndex": 2220,
+    "totalBlockingTime": 258,
+    "maxPotentialFID": 273,
+    "cumulativeLayoutShift": 0.0061701924709819155,
+    "cumulativeLayoutShiftMainFrame": 0.0061701924709819155,
+    "timeToFirstByte": 201,
+    "observedTimeOrigin": 0,
+    "observedTimeOriginTs": 1625187800560,
+    "observedNavigationStart": 0,
+    "observedNavigationStartTs": 1625187800560,
+    "observedFirstPaint": 555,
+    "observedFirstPaintTs": 1625188355948,
+    "observedFirstContentfulPaint": 555,
+    "observedFirstContentfulPaintTs": 1625188355948,
+    "observedFirstContentfulPaintAllFrames": 555,
+    "observedFirstContentfulPaintAllFramesTs": 1625188355948,
+    "observedLargestContentfulPaint": 1435,
+    "observedLargestContentfulPaintTs": 1625189235160,
+    "observedLargestContentfulPaintAllFrames": 1435,
+    "observedLargestContentfulPaintAllFramesTs": 1625189235160,
+    "observedTraceEnd": 3373,
+    "observedTraceEndTs": 1625191174019,
+    "observedLoad": 1215,
+    "observedLoadTs": 1625189015526,
+    "observedDomContentLoaded": 1,
+    "observedDomContentLoadedTs": 1625187801157,
+    "observedCumulativeLayoutShift": 0.0061701924709819155,
+    "observedCumulativeLayoutShiftMainFrame": 0.0061701924709819155,
+    "observedFirstVisualChange": 555,
+    "observedFirstVisualChangeTs": 1625188355560,
+    "observedLastVisualChange": 2073,
+    "observedLastVisualChangeTs": 1625189873560,
+    "observedSpeedIndex": 1141,
+    "observedSpeedIndexTs": 1625188941292
+  },
+  "categories": {
+    "performance": 0.67,
+    "accessibility": 0.92,
+    "best-practices": 0.73,
+    "seo": 0.92
+  },
+  "resources": [
+    {
+      "resourceType": "total",
+      "label": "Total",
+      "requestCount": 133,
+      "transferSize": 3972003
+    },
+    {
+      "resourceType": "script",
+      "label": "Script",
+      "requestCount": 17,
+      "transferSize": 3129728
+    },
+    {
+      "resourceType": "stylesheet",
+      "label": "Stylesheet",
+      "requestCount": 8,
+      "transferSize": 381281
+    },
+    {
+      "resourceType": "font",
+      "label": "Font",
+      "requestCount": 3,
+      "transferSize": 306044
+    },
+    {
+      "resourceType": "document",
+      "label": "Document",
+      "requestCount": 2,
+      "transferSize": 99268
+    },
+    {
+      "resourceType": "other",
+      "label": "Other",
+      "requestCount": 99,
+      "transferSize": 53534
+    },
+    {
+      "resourceType": "image",
+      "label": "Image",
+      "requestCount": 4,
+      "transferSize": 2148
+    },
+    {
+      "resourceType": "media",
+      "label": "Media",
+      "requestCount": 0,
+      "transferSize": 0
+    },
+    {
+      "resourceType": "third-party",
+      "label": "Third-party",
+      "requestCount": 133,
+      "transferSize": 3972003
+    }
+  ],
+  "audits": {
+    "first-contentful-paint": {
+      "value": 816.87,
+      "unit": "millisecond",
+      "score": 0.94
+    },
+    "largest-contentful-paint": {
+      "value": 3305.4179999999997,
+      "unit": "millisecond",
+      "score": 0.27
+    },
+    "speed-index": {
+      "value": 2219.621439822287,
+      "unit": "millisecond",
+      "score": 0.53
+    },
+    "total-blocking-time": {
+      "value": 258,
+      "unit": "millisecond",
+      "score": 0.67
+    },
+    "max-potential-fid": {
+      "value": 273,
+      "unit": "millisecond",
+      "score": 0.43
+    },
+    "cumulative-layout-shift": {
+      "value": 0.0061701924709819155,
+      "unit": "unitless",
+      "score": 1
+    },
+    "server-response-time": {
+      "value": 69,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "interactive": {
+      "value": 4301.870000000001,
+      "unit": "millisecond",
+      "score": 0.53
+    },
+    "redirects": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "mainthread-work-breakdown": {
+      "value": 1840.3239999999098,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "bootup-time": {
+      "value": 1123.5999999999813,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "network-rtt": {
+      "value": 0.889,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "network-server-latency": {
+      "value": 40.870000000000005,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "metrics": {
+      "value": 4302,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "total-byte-weight": {
+      "value": 3972003,
+      "unit": "byte",
+      "score": 0.5
+    },
+    "unminified-css": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "unminified-javascript": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "unused-css-rules": {
+      "value": 200,
+      "unit": "millisecond",
+      "score": 0
+    },
+    "unused-javascript": {
+      "value": 1040,
+      "unit": "millisecond",
+      "score": 0
+    },
+    "cache-insight": {
+      "value": 442.40625,
+      "unit": "byte",
+      "score": 0.5
+    },
+    "document-latency-insight": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "dom-size-insight": {
+      "value": 1630,
+      "unit": "element",
+      "score": 1
+    },
+    "duplicated-javascript-insight": {
+      "value": 0,
+      "unit": "byte",
+      "score": 1
+    },
+    "font-display-insight": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "image-delivery-insight": {
+      "value": 0,
+      "unit": "byte",
+      "score": 1
+    },
+    "legacy-javascript-insight": {
+      "value": 7471,
+      "unit": "byte",
+      "score": 0.5
+    },
+    "modern-http-insight": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    },
+    "render-blocking-insight": {
+      "value": 441,
+      "unit": "millisecond",
+      "score": 0
+    },
+    "viewport-insight": {
+      "value": 0,
+      "unit": "millisecond",
+      "score": 1
+    }
+  },
+  "blockingResources": 9,
+  "accessibility": {
+    "button-name": [
+      {
+        "element": "<button class=\"ytdTextInputAssistantButton\">",
+        "bounds": {
+          "top": 15,
+          "bottom": 41,
+          "left": 853,
+          "right": 880,
+          "width": 27,
+          "height": 26
+        },
+        "label": "div.ytSearchboxComponentInputBox > div.ytSearchboxComponentYtdTextInputAssistantWrapper > ytd-text-input-assistant.ytdTextInputAssistantHost > button.ytdTextInputAssistantButton"
+      },
+      {
+        "element": "<button id=\"expander-collapser-button\" aria-controls=\"section-items\" class=\"style-scope ytd-guide-collapsible-section-entry-renderer\" aria-expanded=\"false\">",
+        "bounds": {
+          "top": 202,
+          "bottom": 226,
+          "left": 184,
+          "right": 208,
+          "width": 24,
+          "height": 24
+        },
+        "label": "div#items > ytd-guide-collapsible-section-entry-renderer.style-scope > div#header > button#expander-collapser-button"
+      }
+    ],
+    "target-size": [
+      {
+        "element": "<a slot=\"guide-links-secondary\" href=\"/t/terms\" style=\"display: none;\">",
+        "bounds": {
+          "top": 884,
+          "bottom": 904,
+          "left": 24,
+          "right": 184,
+          "width": 160,
+          "height": 20
+        },
+        "label": "Условия использования"
+      },
+      {
+        "element": "<a slot=\"guide-links-secondary\" href=\"/t/privacy\" style=\"display: none;\">",
+        "bounds": {
+          "top": 904,
+          "bottom": 924,
+          "left": 24,
+          "right": 169,
+          "width": 145,
+          "height": 20
+        },
+        "label": "Конфиденциальность"
+      }
+    ]
+  }
+}

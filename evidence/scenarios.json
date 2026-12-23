@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-23T06:49:17.136Z",
+  "desktop": [
+    1440,
+    1440
+  ],
+  "mobile": [
+    390,
+    390
+  ],
+  "slashFocus": true,
+  "whitespace": "   ",
+  "noChange": true,
+  "suggestions": [
+    "планета земля из космоса",
+    "планета земля из космоса видео",
+    "планета земля вид из космоса",
+    "планета земля вид из космоса в реальном времени"
+  ],
+  "escapedText": "планета земля",
+  "clearedText": "",
+  "enterResult": "Планета Земля из космоса - YouTube",
+  "searchButton": "/results",
+  "filtersAfterEsc": true,
+  "videoFilter": true,
+  "videoFilterReopened": true,
+  "videoBeforeK": {
+    "time": 4.668602,
+    "paused": false,
+    "ready": 4
+  },
+  "videoAfterK": {
+    "time": 4.674944,
+    "paused": true,
+    "ready": 4
+  },
+  "backTo": "/results",
+  "restoredQuery": "Планета Земля из космоса",
+  "logoDestination": "/",
+  "history": [
+    "История поиска и просмотра недоступна",
+    "Чтобы посмотреть историю просмотра, войдите в аккаунт. Подробнее...",
+    "Войти"
+  ],
+  "mobileTitle": "Планета Земля из космоса - YouTube"
+}
